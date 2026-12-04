@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.rtr2.snapshot.v1",
+ "study": "RTR-2-DISTILLATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seal": {
+  "number": 1957,
+  "label": "OMEGA-000001957",
+  "verdict": "ALLOWED"
+ },
+ "merkle_root": "d097bccbbee6b8638642b92c56bdc9cf2ec027cd81affa48231f7da655c2fe15",
+ "bundle": "https://clawx.click/evidence/rtr2-distillation-2026-12-04/",
+ "verdicts": {
+  "CAPACITY_REPLICATES": "SUPPORTED",
+  "COMPRESSION_BUYS_CAPABILITY": "NOT_SUPPORTED",
+  "COMPRESSION_RECOVERS_CAPACITY": "NOT_SUPPORTED",
+  "COMPRESSION_CURVE": "SUPPORTED",
+  "GOVERNED_INTEGRITY": "PASS",
+  "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ "headline": "RTR-2: distillation 64 0.191 vs recency 0.199 (H02 -0.008); GROW 0.581; non-inferiority to GROW fails.",
+ "arms": {
+  "FROZEN": {
+   "primary": 0.0,
+   "depth3": 0.0,
+   "transfer": 0.0,
+   "cumulative_primary": 0.0,
+   "items": 0.0
+  },
+  "GROW": {
+   "primary": 0.580892,
+   "depth3": 0.612467,
+   "transfer": 0.471354,
+   "cumulative_primary": 0.449951,
+   "items": 144.0
+  },
+  "REC64": {
+   "primary": 0.19873,
+   "depth3": 0.161947,
+   "transfer": 0.168945,
+   "cumulative_primary": 0.06779,
+   "items": 64.0
+  },
+  "UTILITY64": {
+   "primary": 0.27653,
+   "depth3": 0.263021,
+   "transfer": 0.219076,
+   "cumulative_primary": 0.145589,
+   "items": 64.0
+  },
+  "DISTILL64": {
+   "primary": 0.190511,
+   "depth3": 0.152669,
+   "transfer": 0.16097,
+   "cumulative_primary": 0.05957,
+   "items": 64.0
+  },
+  "DISTILL128": {
+   "primary": 0.293701,
+   "depth3": 0.298177,
+   "transfer": 0.260091,
+   "cumulative_primary": 0.16276,
+   "items": 128.0
+  },
+  "RANDOM64": {
+   "primary": 0.206868,
+   "depth3": 0.164062,
+   "transfer": 0.187988,
+   "cumulative_primary": 0.075928,
+   "items": 64.0
+  }
+ },
+ "verifier": "SUMMARY: 104/104 checks passed",
+ "tamper": "8/8 rejected",
+ "scale": {
+  "generation_experiments": 8064,
+  "sealed_task_evaluations": 1032192,
+  "paired_worlds": 192,
+  "model_calls": 0
+ },
+ "limits": [
+  "Constructed permutation substrate; not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.",
+  "One host; two committed salts; 192 paired worlds; no external reviewer, no third-party audit.",
+  "Distillation composes pairs only; the composed item must cover the union of its parents' development coverage.",
+  "Level E is not established."
+ ]
+}

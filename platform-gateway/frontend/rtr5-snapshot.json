@@ -1,0 +1,94 @@
+{
+ "schema": "cain42.rtr5.snapshot.v1",
+ "study": "RTR-5-GENERATOR-BREADTH",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seal": {
+  "number": 1967,
+  "label": "OMEGA-000001967",
+  "verdict": "ALLOWED"
+ },
+ "merkle_root": "04ee56b490be6e8691ad9382fab803895fef8874b72dc8bd039e34a3313dbc17",
+ "bundle": "https://clawx.click/evidence/rtr5-breadth-2026-12-04/",
+ "verdicts": {
+  "BREADTH_LAW": "NOT_SUPPORTED",
+  "DRAMATIC_GAIN": "NOT_SUPPORTED",
+  "COMPOUNDING": "NOT_SUPPORTED",
+  "TRANSFER": "NOT_SUPPORTED",
+  "GOVERNED_INTEGRITY": "PASS",
+  "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ "headline": "RTR-5 breadth law at capacity 512: width 16 0.532 -> 32 0.577 -> 64 0.616 -> 128 0.346; end-to-end -0.187; Spearman -0.563.",
+ "breadth_curve": [
+  {
+   "width": 16,
+   "primary": 0.532422
+  },
+  {
+   "width": 32,
+   "primary": 0.577344
+  },
+  {
+   "width": 64,
+   "primary": 0.615625
+  },
+  {
+   "width": 128,
+   "primary": 0.345703
+  }
+ ],
+ "curve_spearman": -0.563104,
+ "arms": {
+  "FROZEN": {
+   "primary": 0.0,
+   "depth3": 0.0,
+   "transfer": 0.0,
+   "cumulative_primary": 0.0,
+   "items": 0.0,
+   "width": 0.0,
+   "cost": 0.0
+  },
+  "W16": {
+   "primary": 0.532422,
+   "depth3": 0.564063,
+   "transfer": 0.428906,
+   "cumulative_primary": 0.394922,
+   "items": 120.0,
+   "width": 16.0,
+   "cost": 120.0
+  },
+  "W32": {
+   "primary": 0.577344,
+   "depth3": 0.61875,
+   "transfer": 0.475781,
+   "cumulative_primary": 0.414062,
+   "items": 240.0,
+   "width": 32.0,
+   "cost": 240.0
+  },
+  "W64": {
+   "primary": 0.615625,
+   "depth3": 0.663281,
+   "transfer": 0.523438,
+   "cumulative_primary": 0.40625,
+   "items": 480.0,
+   "width": 64.0,
+   "cost": 480.0
+  },
+  "W128": {
+   "primary": 0.345703,
+   "depth3": 0.279687,
+   "transfer": 0.311719,
+   "cumulative_primary": 0.064453,
+   "items": 512.0,
+   "width": 128.0,
+   "cost": 960.0
+  }
+ },
+ "limits": [
+  "Constructed permutation substrate; not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.",
+  "One host; two committed salts; 80 paired worlds; no external reviewer, no third-party audit.",
+  "Generator width costs more candidate evaluations; cost is reported, not equalised.",
+  "Level E is not established."
+ ]
+}

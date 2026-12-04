@@ -1,0 +1,197 @@
+{
+ "schema": "cain42.rtr1.snapshot.v1",
+ "study": "RTR-1-RETENTION-COMPOUNDING",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seal": {
+  "number": 1918,
+  "label": "OMEGA-000001918",
+  "verdict": "ALLOWED"
+ },
+ "merkle_root": "c6e345c8a5d8ac7b0cd62a8c4c928aeca7418c20d0555befaa29ab2252095e8c",
+ "bundle": "https://clawx.click/evidence/rtr1-retention-rsi-2026-12-04/",
+ "verdicts": {
+  "CAPACITY_IS_BINDING": "SUPPORTED",
+  "CAPACITY_CURVE": "SUPPORTED",
+  "PRINCIPLED_RETENTION": "SUPPORTED",
+  "SEARCH_IS_NOT_THE_LEVER": "SUPPORTED",
+  "MULTIGENERATION_COMPOUNDING": "SUPPORTED",
+  "TRANSFER_AND_DEPTH": "SUPPORTED",
+  "GOVERNED_INTEGRITY": "PASS",
+  "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ "headline": "RTR-1: GROW 0.576 vs REC64 0.188 (capacity delta +0.388); compounding delta +0.388; utility 0.275. Retention, not search, is the binding constraint. Level E not established.",
+ "arms": {
+  "FROZEN": {
+   "primary": 0.0,
+   "depth3": 0.0,
+   "transfer": 0.0,
+   "cumulative_primary": 0.0,
+   "items": 0.0
+  },
+  "GROW": {
+   "primary": 0.576009,
+   "depth3": 0.597168,
+   "transfer": 0.466309,
+   "cumulative_primary": 0.448975,
+   "items": 144.0
+  },
+  "REC32": {
+   "primary": 0.094889,
+   "depth3": 0.058594,
+   "transfer": 0.083822,
+   "cumulative_primary": -0.032145,
+   "items": 32.0
+  },
+  "REC64": {
+   "primary": 0.188477,
+   "depth3": 0.151693,
+   "transfer": 0.162109,
+   "cumulative_primary": 0.061442,
+   "items": 64.0
+  },
+  "REC128": {
+   "primary": 0.344727,
+   "depth3": 0.336589,
+   "transfer": 0.30599,
+   "cumulative_primary": 0.217692,
+   "items": 128.0
+  },
+  "UTILITY64": {
+   "primary": 0.274658,
+   "depth3": 0.257324,
+   "transfer": 0.20638,
+   "cumulative_primary": 0.147624,
+   "items": 64.0
+  },
+  "FIRST64": {
+   "primary": 0.313151,
+   "depth3": 0.272624,
+   "transfer": 0.247233,
+   "cumulative_primary": 0.186117,
+   "items": 64.0
+  },
+  "RANDOM64": {
+   "primary": 0.207357,
+   "depth3": 0.172852,
+   "transfer": 0.178223,
+   "cumulative_primary": 0.080322,
+   "items": 64.0
+  },
+  "UTILITY64_2X": {
+   "primary": 0.166097,
+   "depth3": 0.139323,
+   "transfer": 0.122721,
+   "cumulative_primary": 0.009033,
+   "items": 64.0
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "LOOP_BEATS_FROZEN",
+   "status": "CONFIRMED",
+   "mean": 0.576009
+  },
+  {
+   "id": "H02",
+   "name": "CAPACITY_IS_BINDING",
+   "status": "CONFIRMED",
+   "mean": 0.387533
+  },
+  {
+   "id": "H03",
+   "name": "CAPACITY_CURVE_128",
+   "status": "CONFIRMED",
+   "mean": 0.15625
+  },
+  {
+   "id": "H04",
+   "name": "CAPACITY_CURVE_64",
+   "status": "CONFIRMED",
+   "mean": 0.093587
+  },
+  {
+   "id": "H05",
+   "name": "UTILITY_BEATS_RECENCY",
+   "status": "CONFIRMED",
+   "mean": 0.086182
+  },
+  {
+   "id": "H06",
+   "name": "EARLY_ITEMS_MATTER",
+   "status": "CONFIRMED",
+   "mean": 0.124674
+  },
+  {
+   "id": "H07",
+   "name": "STRUCTURE_BEATS_RANDOM",
+   "status": "CONFIRMED",
+   "mean": 0.368652
+  },
+  {
+   "id": "H09",
+   "name": "COMPOUNDING_GROWS",
+   "status": "CONFIRMED",
+   "mean": 0.387533
+  },
+  {
+   "id": "H10",
+   "name": "STABILITY_GROWS",
+   "status": "CONFIRMED",
+   "mean": 2.041667
+  },
+  {
+   "id": "H11",
+   "name": "TRANSFER_GROWS",
+   "status": "CONFIRMED",
+   "mean": 0.304199
+  },
+  {
+   "id": "H12",
+   "name": "DEPTH3_GROWS",
+   "status": "CONFIRMED",
+   "mean": 0.445475
+  },
+  {
+   "id": "H14",
+   "name": "UTILITY_BEATS_RANDOM",
+   "status": "CONFIRMED",
+   "mean": 0.067301
+  },
+  {
+   "id": "H08",
+   "name": "SEARCH_IS_NOT_THE_LEVER",
+   "status": "CONFIRMED",
+   "mean": 0.108561
+  },
+  {
+   "id": "H13",
+   "name": "VERIFIED_RETENTION_REJECTS_POISON",
+   "status": "PASS",
+   "mean": null
+  }
+ ],
+ "scale": {
+  "generation_experiments": 10368,
+  "sealed_task_evaluations": 1824768,
+  "paired_worlds": 192,
+  "model_calls": 0
+ },
+ "verifier": "SUMMARY: 93/93 checks passed",
+ "tamper": "8/8 rejected",
+ "trinity": {
+  "falsework_clean": true,
+  "keystone_fix_proved": true,
+  "keystone_guard_ok": true,
+  "proofloop_rejected": true,
+  "trinity_pass": true
+ },
+ "limits": [
+  "Constructed permutation substrate; this is not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.",
+  "One host; two committed salts; 192 paired worlds; no external reviewer, no third-party audit.",
+  "The measured object is which items a bounded library keeps, not a new search algorithm.",
+  "Capacity is counted in library items; storage and latency are not priced.",
+  "Level E is not established: no independent reproduction, no adversarial external evaluation, no multi-year soak."
+ ]
+}

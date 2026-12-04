@@ -1,0 +1,101 @@
+{
+ "schema": "cain42.rtr7.snapshot.v1",
+ "study": "RTR-7-PREDICTED-OPTIMUM",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seal": {
+  "number": 1970,
+  "label": "OMEGA-000001970",
+  "verdict": "ALLOWED"
+ },
+ "merkle_root": "530d2000926d58ff15afe84c6c56bd29bda5a8b20523fbfe9f0dc6919f42d1e6",
+ "bundle": "https://clawx.click/evidence/rtr7-predict-2026-12-04/",
+ "verdicts": {
+  "LAWS_PREDICT_OPTIMUM": "PARTIAL",
+  "PREDICTED_IS_RANK_1": "SUPPORTED",
+  "COMPOUNDING": "SUPPORTED",
+  "GOVERNED_INTEGRITY": "PASS",
+  "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ "headline": "RTR-7 predicted optimum rank 1/6: C512_W64 0.635; best C512_W64 0.635; vs W128 +0.260.",
+ "ranking": [
+  "C512_W64",
+  "C4096_W64",
+  "C512_W32",
+  "C512_W128",
+  "C256_W64",
+  "C64_W16"
+ ],
+ "predicted_rank": 1,
+ "arms": {
+  "FROZEN": {
+   "primary": 0.0,
+   "depth3": 0.0,
+   "transfer": 0.0,
+   "cumulative_primary": 0.0,
+   "items": 0.0,
+   "cap": 0.0,
+   "width": 0.0
+  },
+  "C64_W16": {
+   "primary": 0.198828,
+   "depth3": 0.151562,
+   "transfer": 0.173437,
+   "cumulative_primary": 0.078125,
+   "items": 64.0,
+   "cap": 64.0,
+   "width": 16.0
+  },
+  "C256_W64": {
+   "primary": 0.312109,
+   "depth3": 0.260156,
+   "transfer": 0.280469,
+   "cumulative_primary": 0.103906,
+   "items": 256.0,
+   "cap": 256.0,
+   "width": 64.0
+  },
+  "C512_W32": {
+   "primary": 0.585938,
+   "depth3": 0.611719,
+   "transfer": 0.482031,
+   "cumulative_primary": 0.427344,
+   "items": 240.0,
+   "cap": 512.0,
+   "width": 32.0
+  },
+  "C512_W64": {
+   "primary": 0.634766,
+   "depth3": 0.664844,
+   "transfer": 0.535937,
+   "cumulative_primary": 0.426563,
+   "items": 480.0,
+   "cap": 512.0,
+   "width": 64.0
+  },
+  "C512_W128": {
+   "primary": 0.375,
+   "depth3": 0.3125,
+   "transfer": 0.346875,
+   "cumulative_primary": 0.089063,
+   "items": 512.0,
+   "cap": 512.0,
+   "width": 128.0
+  },
+  "C4096_W64": {
+   "primary": 0.634766,
+   "depth3": 0.664844,
+   "transfer": 0.535937,
+   "cumulative_primary": 0.426563,
+   "items": 480.0,
+   "cap": 4096.0,
+   "width": 64.0
+  }
+ },
+ "limits": [
+  "Constructed permutation substrate; not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.",
+  "One host; two committed salts; 80 paired worlds; no external reviewer, no third-party audit.",
+  "The prediction is derived from RTR-4/5/6 on earlier salts; this run uses fresh salts.",
+  "Level E is not established."
+ ]
+}

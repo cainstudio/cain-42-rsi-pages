@@ -1,0 +1,105 @@
+{
+ "schema": "cain42.rtr6.snapshot.v1",
+ "study": "RTR-6-FLOOD-FILTER",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seal": {
+  "number": 1969,
+  "label": "OMEGA-000001969",
+  "verdict": "ALLOWED"
+ },
+ "merkle_root": "589230ec85cc720384223317ff16962ad77ea52d81e83d3470ffb565f96ba986",
+ "bundle": "https://clawx.click/evidence/rtr6-filter-2026-12-04/",
+ "verdicts": {
+  "FILTER_RECOVERS": "SUPPORTED",
+  "MATCHES_WIDTH64": "NOT_SUPPORTED",
+  "COMPOUNDING": "SUPPORTED",
+  "GOVERNED_INTEGRITY": "PASS",
+  "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ "headline": "RTR-6 flood filter: W128 unfiltered 0.362; min-support 2 0.371; 3 0.363; utility 0.429; width-64 reference 0.601.",
+ "breadth_curve": [
+  {
+   "width": 64,
+   "primary": 0.601172
+  },
+  {
+   "width": 128,
+   "primary": 0.3625
+  },
+  {
+   "width": 128.5,
+   "primary": 0.371484
+  },
+  {
+   "width": 128.75,
+   "primary": 0.363281
+  },
+  {
+   "width": 129,
+   "primary": 0.428516
+  }
+ ],
+ "arms": {
+  "FROZEN": {
+   "primary": 0.0,
+   "depth3": 0.0,
+   "transfer": 0.0,
+   "cumulative_primary": 0.0,
+   "items": 0.0,
+   "width": 0,
+   "cost": 0.0
+  },
+  "W64_REC": {
+   "primary": 0.601172,
+   "depth3": 0.639844,
+   "transfer": 0.526563,
+   "cumulative_primary": 0.413672,
+   "items": 480.0,
+   "width": 64,
+   "cost": 480.0
+  },
+  "W128_REC": {
+   "primary": 0.3625,
+   "depth3": 0.317188,
+   "transfer": 0.34375,
+   "cumulative_primary": 0.096484,
+   "items": 512.0,
+   "width": 128,
+   "cost": 960.0
+  },
+  "W128_SUP2": {
+   "primary": 0.371484,
+   "depth3": 0.30625,
+   "transfer": 0.361719,
+   "cumulative_primary": 0.191406,
+   "items": 512.0,
+   "width": 128,
+   "cost": 833.65
+  },
+  "W128_SUP3": {
+   "primary": 0.363281,
+   "depth3": 0.352344,
+   "transfer": 0.292969,
+   "cumulative_primary": 0.330469,
+   "items": 22.975,
+   "width": 128,
+   "cost": 22.975
+  },
+  "W128_UTIL": {
+   "primary": 0.428516,
+   "depth3": 0.414844,
+   "transfer": 0.386719,
+   "cumulative_primary": 0.1625,
+   "items": 512.0,
+   "width": 128,
+   "cost": 960.0
+  }
+ },
+ "limits": [
+  "Constructed permutation substrate; not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.",
+  "One host; two committed salts; 80 paired worlds; no external reviewer, no third-party audit.",
+  "Generator width costs more candidate evaluations; cost is reported, not equalised.",
+  "Level E is not established."
+ ]
+}

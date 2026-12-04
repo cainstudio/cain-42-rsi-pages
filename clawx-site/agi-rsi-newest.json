@@ -1,0 +1,14 @@
+{
+ "bundle": "rtr8-cross-2026-12-04",
+ "external_review": "NOT_OBTAINED",
+ "gates": null,
+ "generated_at": "2026-12-04T19:48:12Z",
+ "headline": "RTR-8 predicted optimum rank 1/6: C512_W64 0.764; best C512_W64 0.764; vs W128 +0.181.",
+ "result": "",
+ "schema": "cain42.portal-newest.v1",
+ "seal": "OMEGA-000001972",
+ "study": "RTR-8-CROSS-SUBSTRATE",
+ "title": "RTR 8 CROSS SUBSTRATE",
+ "url": "https://clawx.click/evidence/rtr8-cross-2026-12-04/",
+ "verifier": "https://clawx.click/evidence/rtr8-cross-2026-12-04/"
+}

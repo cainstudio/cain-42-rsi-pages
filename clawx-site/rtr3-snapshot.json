@@ -1,0 +1,95 @@
+{
+ "schema": "cain42.rtr3.snapshot.v1",
+ "study": "RTR-3-PARTITIONING",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seal": {
+  "number": 1961,
+  "label": "OMEGA-000001961",
+  "verdict": "ALLOWED"
+ },
+ "merkle_root": "65687d77052b6a20c2faf6ea77486bdf90fe0edb4fc006db4f017f51beb0e815",
+ "bundle": "https://clawx.click/evidence/rtr3-partitioning-2026-12-04/",
+ "verdicts": {
+  "CAPACITY_REPLICATES": "SUPPORTED",
+  "PARTITION_BEATS_EVICTION": "NOT_SUPPORTED",
+  "PARTITION_BEATS_UTILITY": "NOT_SUPPORTED",
+  "PARTITION_RECOVERS_CAPACITY": "NOT_SUPPORTED",
+  "PARTITION_CURVE": "SUPPORTED",
+  "GOVERNED_INTEGRITY": "PASS",
+  "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ "headline": "RTR-3: partitioning 64 0.076 vs recency 0.194 (H02 -0.118); GROW 0.584; non-inferiority to GROW fails.",
+ "arms": {
+  "FROZEN": {
+   "primary": 0.0,
+   "depth3": 0.0,
+   "transfer": 0.0,
+   "cumulative_primary": 0.0,
+   "items": 0.0
+  },
+  "GROW": {
+   "primary": 0.584391,
+   "depth3": 0.612467,
+   "transfer": 0.484701,
+   "cumulative_primary": 0.454753,
+   "items": 144.0
+  },
+  "REC64": {
+   "primary": 0.194255,
+   "depth3": 0.14681,
+   "transfer": 0.173665,
+   "cumulative_primary": 0.064616,
+   "items": 64.0
+  },
+  "UTILITY64": {
+   "primary": 0.272949,
+   "depth3": 0.263021,
+   "transfer": 0.239095,
+   "cumulative_primary": 0.143311,
+   "items": 64.0
+  },
+  "PART64": {
+   "primary": 0.076497,
+   "depth3": 0.04834,
+   "transfer": 0.076823,
+   "cumulative_primary": 0.00887,
+   "items": 17.432292
+  },
+  "PART128": {
+   "primary": 0.203613,
+   "depth3": 0.162435,
+   "transfer": 0.183757,
+   "cumulative_primary": 0.073975,
+   "items": 33.223958
+  },
+  "PARTMIX64": {
+   "primary": 0.185059,
+   "depth3": 0.148763,
+   "transfer": 0.169759,
+   "cumulative_primary": 0.05542,
+   "items": 41.755208
+  },
+  "RANDOM64": {
+   "primary": 0.213298,
+   "depth3": 0.17627,
+   "transfer": 0.186686,
+   "cumulative_primary": 0.083659,
+   "items": 64.0
+  }
+ },
+ "verifier": "SUMMARY: 109/109 checks passed",
+ "tamper": "8/8 rejected",
+ "scale": {
+  "generation_experiments": 9216,
+  "sealed_task_evaluations": 1179648,
+  "paired_worlds": 192,
+  "model_calls": 0
+ },
+ "limits": [
+  "Constructed permutation substrate; not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.",
+  "One host; two committed salts; 192 paired worlds; no external reviewer, no third-party audit.",
+  "Partitioning composes pairs only; the composed item must cover the union of its parents' development coverage.",
+  "Level E is not established."
+ ]
+}

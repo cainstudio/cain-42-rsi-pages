@@ -1,0 +1,95 @@
+{
+ "schema": "cain42.rtr8.snapshot.v1",
+ "study": "RTR-8-CROSS-SUBSTRATE",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seal": {
+  "number": 1972,
+  "label": "OMEGA-000001972",
+  "verdict": "ALLOWED"
+ },
+ "merkle_root": "e4200ed87932f27bb8f207880fb140be2cdcd9484c74a1466d1e66a9b48ec5c8",
+ "bundle": "https://clawx.click/evidence/rtr8-cross-2026-12-04/",
+ "verdicts": {
+  "LAWS_PREDICT_OPTIMUM": "PARTIAL",
+  "PREDICTED_IS_RANK_1": "SUPPORTED",
+  "COMPOUNDING": "SUPPORTED",
+  "GOVERNED_INTEGRITY": "PASS",
+  "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ "headline": "RTR-8 predicted optimum rank 1/6: C512_W64 0.764; best C512_W64 0.764; vs W128 +0.181.",
+ "ranking": [
+  "C512_W64",
+  "C4096_W64",
+  "C512_W32",
+  "C512_W128",
+  "C256_W64",
+  "C64_W16"
+ ],
+ "predicted_rank": 1,
+ "domain": "boolean_circuit",
+ "arms": {
+  "FROZEN": {
+   "primary": 0.0,
+   "depth3": 0.0,
+   "transfer": 0.0,
+   "items": 0.0,
+   "cap": 0.0,
+   "width": 0.0
+  },
+  "C64_W16": {
+   "primary": 0.183594,
+   "depth3": 0.125,
+   "transfer": 0.155469,
+   "items": 64.0,
+   "cap": 64.0,
+   "width": 16.0
+  },
+  "C256_W64": {
+   "primary": 0.461719,
+   "depth3": 0.419531,
+   "transfer": 0.436719,
+   "items": 256.0,
+   "cap": 256.0,
+   "width": 64.0
+  },
+  "C512_W32": {
+   "primary": 0.642969,
+   "depth3": 0.633594,
+   "transfer": 0.564063,
+   "items": 240.0,
+   "cap": 512.0,
+   "width": 32.0
+  },
+  "C512_W64": {
+   "primary": 0.764062,
+   "depth3": 0.775781,
+   "transfer": 0.682813,
+   "items": 480.0,
+   "cap": 512.0,
+   "width": 64.0
+  },
+  "C512_W128": {
+   "primary": 0.582812,
+   "depth3": 0.552344,
+   "transfer": 0.541406,
+   "items": 512.0,
+   "cap": 512.0,
+   "width": 128.0
+  },
+  "C4096_W64": {
+   "primary": 0.764062,
+   "depth3": 0.775781,
+   "transfer": 0.682813,
+   "items": 480.0,
+   "cap": 4096.0,
+   "width": 64.0
+  }
+ },
+ "limits": [
+  "Constructed permutation substrate; not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.",
+  "One host; two committed salts; 80 paired worlds; no external reviewer, no third-party audit.",
+  "The prediction is derived from RTR-4/5/6 on earlier salts; this run uses fresh salts.",
+  "Level E is not established."
+ ]
+}

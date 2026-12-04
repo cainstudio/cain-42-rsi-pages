@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "1eb18417f67c4289900f7bcd83fb3a88",
+ "decision_id": "fd_23cb26c0432b40b68a2de62a",
+ "seal_number": 1968,
+ "seal_label": "OMEGA-000001968",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/rtr4-capacity-scaling-2026-12-04/d507f4e3baae22fd56a56635f4e559cebe0e2f940d44fe7a0b08dd273e24bf1f",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "2f6f9f5a57ef00f4a166cc05804a8614fc0d6adc0d59b301a1b65485b66b51ac",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-04T18:03:15Z",
+ "expires_at": "2026-12-04T18:03:45Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Ry8lCI+X2UuKU1eRnhil1UqXEo+ZzCza0xKqtWfVp6qZczK6gnJV5e5rP8sTLQkVi8a68sgfmyENeHbuP8QfDA=="
+}
